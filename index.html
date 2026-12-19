@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>徐熠宇 · 产品工程师作品集</title>
+<meta name="description" content="徐熠宇 —— 湖北工业大学机器人工程 2027 届，产品工程师作品集：今日工作台 Workbench、吃什么 · 校园美食地图、核管道检测无人车、工业 PCB 缺陷检测 Web 应用。">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- 顶部导航 -->
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top">徐熠宇<span>·</span>作品集</a>
+    <nav class="nav-links">
+      <a href="#project-1">今日工作台</a>
+      <a href="#project-2">吃什么</a>
+      <a href="#project-3">无人车</a>
+      <a href="#project-4">PCB 检测</a>
+      <a href="#skills">能力</a>
+    </nav>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow">2027 届 · 产品工程师 / 产品经理（硬件方向）</p>
+      <h1>徐熠宇</h1>
+      <p class="lede">从 3D 模型做到能跑的样机，从需求做到能用的产品——<br>把「想法」变成做得出来、测得了数、讲得清楚的东西。</p>
+      <div class="hero-meta">
+        <span>📍 湖北工业大学 · 机器人工程 · 本科</span>
+        <span>🗓 2027.07 可入职</span>
+      </div>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#projects">看作品 ↓</a>
+        <a class="btn btn-ghost" href="https://github.com/xyyedward" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="btn btn-ghost" href="mailto:1487724152@qq.com">联系我</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="stat"><b>66</b><span>个自动化测试 · Workbench</span></div>
+      <div class="stat"><b>82.77%</b><span>PCB 缺陷识别率</span></div>
+      <div class="stat"><b>95%+</b><span>超声检测准确率</span></div>
+      <div class="stat"><b>80+</b><span>人跨部门团队 · 部长</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 作品列表 -->
+<section id="projects" class="section">
+  <p class="section-kicker">PROJECTS</p>
+  <h2 class="section-title">代表作品</h2>
+  <div class="cards">
+
+    <!-- 01 -->
+    <article class="card" id="project-1">
+      <div class="card-head">
+        <span class="card-num">01</span>
+        <div>
+          <h3>今日工作台 Workbench</h3>
+          <p class="card-sub">本地离线的个人任务台 · Windows 桌面应用</p>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="card-visual">
+          <img src="assets/img/workbench.png" alt="今日工作台 Workbench 看板视图截图" loading="lazy">
+        </div>
+        <div class="card-copy">
+          <p>一个只为「今天」与计划服务的桌面任务台。没有账号、没有云同步、没有团队协作，打开就能用，数据是一份放在自己电脑里的 tasks.json。</p>
+          <ul class="tag-list">
+            <li>Electron 45</li><li>原生 JS</li><li>66 个测试</li><li>离线优先</li><li>原子写入 + 备份</li>
+          </ul>
+          <div class="card-metrics">
+            <span><b>4</b> 种视图</span>
+            <span><b>18</b> 个 IPC 通道</span>
+            <span><b>7 天</b> 快照回退</span>
+          </div>
+          <a class="card-link" href="https://github.com/xyyedward/workbench" target="_blank" rel="noopener">查看仓库 ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- 02 -->
+    <article class="card" id="project-2">
+      <div class="card-head">
+        <span class="card-num">02</span>
+        <div>
+          <h3>吃什么 · 校园美食地图</h3>
+          <p class="card-sub">从「地图浏览器」改版为「吃饭决策工具」的校园餐饮决策应用</p>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="card-visual shots">
+          <img src="assets/img/foodmap-home.png" alt="吃什么 今日推荐首页" loading="lazy">
+          <img src="assets/img/foodmap-onboarding.png" alt="吃什么 口味设置" loading="lazy">
+          <img src="assets/img/foodmap-mine.png" alt="吃什么 我的地图" loading="lazy">
+        </div>
+        <div class="card-copy">
+          <p>打开就知道今天吃什么——一道具体的「今日推荐」，换一个就换一道，吃完打分，下次更准。首屏是一道可以吃的推荐，地图降级为「确认位置」的辅助页。</p>
+          <ul class="tag-list">
+            <li>纯静态单页</li><li>零构建零依赖</li><li>Hash 路由</li><li>localStorage</li>
+          </ul>
+          <div class="card-metrics">
+            <span><b>20</b> 家档口</span>
+            <span><b>9</b> 个页面</span>
+            <span><b>8</b> 屏可点 demo</span>
+          </div>
+          <a class="card-link" href="https://xyyedward.github.io/food-map-demo/" target="_blank" rel="noopener">在线 Demo ↗</a>
+          <a class="card-link muted" href="https://github.com/xyyedward/food-map" target="_blank" rel="noopener">仓库 ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- 03 -->
+    <article class="card" id="project-3">
+      <div class="card-head">
+        <span class="card-num">03</span>
+        <div>
+          <h3>核管道检测无人车</h3>
+          <p class="card-sub">省级科创项目 · 机械结构负责人 · 管道外壁自主行驶与超声检测</p>
+        </div>
+      </div>
+      <div class="card-body single">
+        <div class="card-copy">
+          <p>面向工业管道外壁的检测设备：小车要在变径、焊缝、弯头、粉尘和湿滑表面组成的复杂管道上自主行驶，并带着检测头完成超声缺陷检测。我负责整机机械结构设计。</p>
+          <ul class="tag-list">
+            <li>SolidWorks</li><li>STM32</li><li>C/C++</li><li>双轮独立悬架</li><li>可调预紧</li>
+          </ul>
+          <div class="card-metrics">
+            <span><b>95%+</b> 样机检测准确率</span>
+            <span><b>2 年</b> 校园孵化园</span>
+            <span><b>省级</b> 大学生创新创业项目</span>
+            <span><b>金点子</b> 武汉创业奖金</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 04 -->
+    <article class="card" id="project-4">
+      <div class="card-head">
+        <span class="card-num">04</span>
+        <div>
+          <h3>工业 PCB 缺陷检测 Web 应用</h3>
+          <p class="card-sub">华为开发者大赛 · 具身机器人 AI 算法赛 · 独立开发</p>
+        </div>
+      </div>
+      <div class="card-body single">
+        <div class="card-copy">
+          <p>从图像上传、AI 视觉推理到检测结果可视化的全流程 Web 应用，用数据而不是直觉来提升缺陷识别能力。</p>
+          <ul class="tag-list">
+            <li>计算机视觉</li><li>数据集处理</li><li>Bad Case 分析</li><li>Web 全栈</li>
+          </ul>
+          <div class="card-metrics">
+            <span><b>82.77%</b> 缺陷识别率</span>
+            <span><b>全栈</b> 独立完成</span>
+            <span><b>Bad Case</b> 按类别评测</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- 能力 -->
+<section id="skills" class="section alt">
+  <p class="section-kicker">SKILLS</p>
+  <h2 class="section-title">能力一览</h2>
+  <div class="skills-grid">
+    <div class="skill">
+      <h4>结构设计</h4>
+      <p>熟练使用 SolidWorks、AutoCAD 完成整机建模与出图；了解公差配合与常见加工方式（CNC / 钣金 / 3D 打印）的取舍；做过机械结构选型、出图与物料清单整理。</p>
+    </div>
+    <div class="skill">
+      <h4>嵌入式与硬件</h4>
+      <p>熟练使用 STM32 做嵌入式开发（电机驱动、多传感器采集），具备 C/C++ 与硬件电路调试能力；参与过无人车运动控制与传感器采集的逻辑实现。</p>
+    </div>
+    <div class="skill">
+      <h4>软件开发</h4>
+      <p>Python、JavaScript / Node.js、Git、Linux；可独立完成 Electron 桌面应用与 Web 全栈开发，具备 AI 视觉应用与数据处理经验。</p>
+    </div>
+    <div class="skill">
+      <h4>产品与协作</h4>
+      <p>可独立撰写 PRD、绘制原型，熟练使用 Figma、Jira、Excel 与 Office 三件套；做过 4 个部门 80 余人的校团委科技实践部负责人，擅长需求整理与跨团队沟通。</p>
+    </div>
+  </div>
+  <div class="honors">
+    <h4>荣誉与证书</h4>
+    <ul>
+      <li>蓝桥杯电子设计竞赛 · 省级二等奖</li>
+      <li>武汉金点子创业奖金（核管道检测无人车项目）</li>
+      <li>湖北省大学生创新创业训练计划（省级科创项目）</li>
+      <li>2025、2026 学年校三等奖学金</li>
+      <li>小型电商创业项目：负责选品、供应链与投放，月营收达 10w+</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 联系 -->
+<section class="contact">
+  <h2>想细聊某个项目？</h2>
+  <p>欢迎直接联系我。</p>
+  <div class="contact-row">
+    <a class="btn btn-primary" href="mailto:1487724152@qq.com">📮 1487724152@qq.com</a>
+    <a class="btn btn-ghost" href="https://github.com/xyyedward" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+  <p class="contact-note">电话：1532644881　·　湖北工业大学 · 武汉</p>
+</section>
+
+<footer class="footer">
+  <p>© 2026 徐熠宇 · 产品工程师作品集（2027 届）</p>
+</footer>
+
+</body>
+</html>
